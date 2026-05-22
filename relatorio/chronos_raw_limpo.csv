@@ -1,0 +1,45 @@
+id_registro,ano_terrestre,local,agente,temperatura_espacial_k,radiacao_cosmica_msv,velocidade_luz_percentual,anomalia_temporal,duracao_visita_horas,energia_consumida_tj,temperatura_celsius,anomalia_bool
+1,2387,andromeda,maya chen,15000.5,2.3,45.2,nao,12.5,8.3,14727.35,False
+2,1945,proxima centauri,james kirk,14800.2,1.8,42.1,nao,8.2,6.1,14527.050000000001,False
+3,2891,via lactea,maya chen,15200.8,2.7,48.3,sim,15.3,9.7,14927.65,True
+4,3012,andromeda,james kirk,14910.497499999998,1.5,44.8,nao,11.2,7.8,14637.347499999998,False
+5,2156,proxima centauri,elena ross,14600.3,2.1,41.5,sim,9.8,6.8,14327.15,True
+6,1888,triangulum,maya chen,14900.7,2.5,46.2,nao,13.1,8.9,14627.550000000001,False
+8,3421,andromeda,james kirk,14700.5,2.2,43.6,sim,10.5,7.3,14427.35,True
+9,2234,triangulum,maya chen,14910.497499999998,2.8,49.1,nao,16.2,10.1,14637.347499999998,False
+10,1776,proxima centauri,elena ross,15300.1,1.9,42.8,nao,8.9,6.4,15026.95,False
+11,2789,andrômeda,james kirk,14500.8,2.4,44.2,sim,11.8,8.1,14227.65,True
+12,3156,via lactea,maya chen,15000.3,115.2,46.8,nao,13.5,9.0,14727.15,False
+13,2445,proxima centauri,elena ross,14800.6,2.0,41.2,nao,9.2,6.6,14527.45,False
+14,1999,triangulum,maya chen,14910.497499999998,2.6,47.9,sim,15.8,10.3,14637.347499999998,True
+16,3289,via lactea,james kirk,14900.9,2.3,45.6,nao,14.8,9.5,14627.75,False
+17,2123,proxima centauri,maya chen,14600.7,1.7,42.3,sim,8.5,6.2,14327.550000000001,True
+18,2934,andromeda,elena ross,15100.5,2.9,49.8,nao,16.5,10.5,14827.35,False
+19,1867,triangulum,james kirk,14910.497499999998,2.1,43.9,nao,10.9,7.6,14637.347499999998,False
+20,2556,via lactea,maya chen,14700.3,125.5,46.1,sim,13.8,9.1,14427.15,True
+21,3178,andromeda,elena ross,15000.8,2.4,45.3,nao,12.8,8.6,14727.65,False
+22,2289,proxima centauri,james kirk,14800.4,1.8,42.6,nao,9.5,6.7,14527.25,False
+23,2812,triangulum,maya chen,15200.6,2.7,48.1,sim,15.5,10.2,14927.45,True
+24,1934,via lactea,elena ross,14910.497499999998,2.2,44.5,nao,11.5,7.9,14637.347499999998,False
+25,2667,andromeda,james kirk,14600.5,2.0,41.8,nao,10.2,7.1,14327.35,False
+26,3390,triangulum,maya chen,14900.2,2.5,46.7,sim,14.5,9.4,14627.050000000001,True
+28,2845,andromeda,james kirk,14700.8,2.3,43.3,sim,11.2,7.7,14427.65,True
+29,1923,via lactea,maya chen,14910.497499999998,2.8,49.5,nao,16.8,10.6,14637.347499999998,False
+30,2534,proxima centauri,elena ross,15300.3,1.9,42.0,nao,8.8,6.3,15027.15,False
+31,3267,andromeda,james kirk,14500.6,2.4,44.9,sim,12.1,8.2,14227.45,True
+32,2112,triangulum,maya chen,15000.1,108.3,46.4,nao,13.9,9.2,14726.95,False
+33,2789,via lactea,elena ross,14800.8,2.1,41.6,nao,9.8,6.9,14527.65,False
+34,1878,andromeda,maya chen,14910.497499999998,2.6,48.7,sim,15.2,9.9,14637.347499999998,True
+36,3134,triangulum,elena ross,14900.5,2.2,45.1,nao,11.9,8.0,14627.35,False
+38,2967,andromeda,maya chen,15100.3,2.7,46.9,nao,13.6,9.1,14827.15,False
+39,1912,triangulum,elena ross,14910.497499999998,2.3,43.7,nao,10.8,7.5,14637.347499999998,False
+40,2578,proxima centauri,james kirk,14700.6,1.8,42.4,sim,9.1,6.5,14427.45,True
+41,3301,andromeda,maya chen,15000.6,2.5,45.8,nao,12.9,8.7,14727.45,False
+42,2134,via lactea,elena ross,14800.3,2.9,49.2,sim,16.1,10.4,14527.15,True
+43,1956,triangulum,james kirk,15200.9,2.1,44.3,nao,11.3,7.8,14927.75,False
+44,2689,andromeda,maya chen,14910.497499999998,2.4,47.6,nao,14.4,9.4,14637.347499999998,False
+45,3212,proxima centauri,elena ross,14600.2,1.7,41.9,sim,8.6,6.2,14327.050000000001,True
+46,2345,via lactea,james kirk,14900.8,2.6,46.3,nao,13.3,8.9,14627.65,False
+48,2756,andromeda,elena ross,14700.1,2.2,43.1,nao,10.6,7.4,14426.95,False
+49,3123,via lactea,james kirk,14910.497499999998,2.8,49.7,nao,17.1,10.8,14637.347499999998,False
+50,2412,proxima centauri,maya chen,15300.5,1.9,42.7,nao,9.3,6.6,15027.35,False

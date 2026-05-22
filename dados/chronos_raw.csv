@@ -1,0 +1,60 @@
+id_registro,ano_terrestre,local,agente,temperatura_espacial_k,radiacao_cosmica_msv,velocidade_luz_percentual,anomalia_temporal,duracao_visita_horas,energia_consumida_tj
+1,2387,andromeda,Maya Chen,15000.5,2.3,45.2,nao,12.5,8.3
+2,1945,proxima centauri,  JAMES KIRK  ,14800.2,1.8,42.1,nao,8.2,6.1
+3,2891,via lactea,maya chen,15200.8,2.7,48.3,sim,15.3,9.7
+4,3012,ANDROMEDA,James Kirk,,1.5,44.8,nao,11.2,7.8
+5,2156,Proxima Centauri,ELENA ROSS,14600.3,2.1,41.5,Sim,9.8,6.8
+6,1888,triangulum,Maya Chen,14900.7,2.5,46.2,nao,13.1,8.9
+7,2567,  VIA LACTEA  ,elena ross,15100.2,-0.8,47.5,nao,14.2,9.2
+8,3421,andromeda,James Kirk,14700.5,2.2,43.6,SIM,10.5,7.3
+9,2234,TRIANGULUM,Maya Chen,,2.8,49.1,nao,16.2,10.1
+10,1776,proxima centauri,  ELENA ROSS  ,15300.1,1.9,42.8,nao,8.9,6.4
+11,2789,Andrômeda,james kirk,14500.8,2.4,44.2,sim,11.8,8.1
+12,3156,via lactea,Maya Chen,15000.3,115.2,46.8,nao,13.5,9.0
+13,2445,PROXIMA CENTAURI,Elena Ross,14800.6,2.0,41.2,Nao,9.2,6.6
+14,1999,triangulum,  MAYA CHEN  ,,2.6,47.9,sim,15.8,10.3
+15,2678,andromeda,elena ross,15200.4,-1.2,48.5,nao,12.3,8.5
+16,3289,VIA LACTEA,James Kirk,14900.9,2.3,45.6,nao,14.8,9.5
+17,2123,proxima centauri,maya chen,14600.7,1.7,42.3,SIM,8.5,6.2
+18,2934,ANDROMEDA,  ELENA ROSS  ,15100.5,2.9,49.8,nao,16.5,10.5
+19,1867,triangulum,james kirk,,2.1,43.9,nao,10.9,7.6
+20,2556,via lactea,Maya Chen,14700.3,125.5,46.1,sim,13.8,9.1
+21,3178,andromeda,Elena Ross,15000.8,2.4,45.3,Nao,12.8,8.6
+22,2289,PROXIMA CENTAURI,  JAMES KIRK  ,14800.4,1.8,42.6,nao,9.5,6.7
+23,2812,triangulum,maya chen,15200.6,2.7,48.1,sim,15.5,10.2
+24,1934,VIA LACTEA,elena ross,,2.2,44.5,nao,11.5,7.9
+25,2667,andromeda,James Kirk,14600.5,2.0,41.8,nao,10.2,7.1
+26,3390,TRIANGULUM,Maya Chen,14900.2,2.5,46.7,SIM,14.5,9.4
+27,2178,proxima centauri,  ELENA ROSS  ,15100.7,-0.5,47.2,nao,13.2,8.8
+28,2845,andromeda,james kirk,14700.8,2.3,43.3,Sim,11.2,7.7
+29,1923,VIA LACTEA,Maya Chen,,2.8,49.5,nao,16.8,10.6
+30,2534,proxima centauri,elena ross,15300.3,1.9,42.0,nao,8.8,6.3
+31,3267,ANDROMEDA,James Kirk,14500.6,2.4,44.9,sim,12.1,8.2
+32,2112,triangulum,  MAYA CHEN  ,15000.1,108.3,46.4,Nao,13.9,9.2
+33,2789,via lactea,Elena Ross,14800.8,2.1,41.6,nao,9.8,6.9
+34,1878,andromeda,maya chen,,2.6,48.7,sim,15.2,9.9
+35,2623,PROXIMA CENTAURI,  JAMES KIRK  ,15200.2,-1.8,47.8,nao,12.5,8.4
+36,3134,triangulum,elena ross,14900.5,2.2,45.1,nao,11.9,8.0
+37,2256,VIA LACTEA,james kirk,14600.9,2.0,119.3,SIM,14.1,9.3
+38,2967,andromeda,Maya Chen,15100.3,2.7,46.9,nao,13.6,9.1
+39,1912,TRIANGULUM,  ELENA ROSS  ,,2.3,43.7,nao,10.8,7.5
+40,2578,proxima centauri,james kirk,14700.6,1.8,42.4,Sim,9.1,6.5
+41,3301,andromeda,maya chen,15000.6,2.5,45.8,nao,12.9,8.7
+42,2134,VIA LACTEA,Elena Ross,14800.3,2.9,49.2,sim,16.1,10.4
+43,1956,triangulum,  JAMES KIRK  ,15200.9,2.1,44.3,nao,11.3,7.8
+44,2689,ANDROMEDA,maya chen,,2.4,47.6,nao,14.4,9.4
+45,3212,proxima centauri,elena ross,14600.2,1.7,41.9,SIM,8.6,6.2
+46,2345,via lactea,James Kirk,14900.8,2.6,46.3,nao,13.3,8.9
+47,1889,TRIANGULUM,  MAYA CHEN  ,15100.4,-0.3,48.9,sim,15.9,10.3
+48,2756,andromeda,elena ross,14700.1,2.2,43.1,Nao,10.6,7.4
+49,3123,VIA LACTEA,james kirk,,2.8,49.7,nao,17.1,10.8
+50,2412,proxima centauri,Maya Chen,15300.5,1.9,42.7,nao,9.3,6.6
+4,3012,ANDROMEDA,James Kirk,,1.5,44.8,nao,11.2,7.8
+8,3421,andromeda,James Kirk,14700.5,2.2,43.6,SIM,10.5,7.3
+17,2123,proxima centauri,maya chen,14600.7,1.7,42.3,SIM,8.5,6.2
+23,2812,triangulum,maya chen,15200.6,2.7,48.1,sim,15.5,10.2
+31,3267,ANDROMEDA,James Kirk,14500.6,2.4,44.9,sim,12.1,8.2
+38,2967,andromeda,Maya Chen,15100.3,2.7,46.9,nao,13.6,9.1
+42,2134,VIA LACTEA,Elena Ross,14800.3,2.9,49.2,sim,16.1,10.4
+48,2756,andromeda,elena ross,14700.1,2.2,43.1,Nao,10.6,7.4
+50,2412,proxima centauri,Maya Chen,15300.5,1.9,42.7,nao,9.3,6.6

@@ -1,0 +1,45 @@
+# ⏳ Chronos Data Pipeline — Limpeza e Tratamento de Dados
+
+Este projeto é a **Fase 2 da evolução da nossa arquitetura de engenharia de dados**. Utilizando como base o aprendizado do projeto anterior (Voyager Pipeline), este script automatizado em Python e Pandas foi desenvolvido para a nova missão do Instituto de Viagens Temporais **CHRONOS**.
+
+O objetivo é realizar a ingestão, o diagnóstico, a limpeza, a transformação e a exportação dos dados de exploração espaço-temporal coletados pelo agente Meridian-7.
+
+---
+
+## 🔁 Continuidade e Evolução (Voyager vs. Chronos)
+
+Enquanto o pipeline do projeto **Voyager** focava em dados de telemetria padrão, a **Missão Chronos** eleva o nível de complexidade do sistema:
+* **Novos Desafios Físicos:** O pipeline agora precisa lidar com anomalias de dados científicos complexos (conversão de escalas Kelvin/Celsius e validação de limites físicos como a velocidade da luz).
+* **Foco em Relatórios Estruturados:** Substituímos a exportação genérica por um relatório unificado em `.html` focado em agrupamentos analíticos específicos (`groupby`) para o Conselho Científico.
+
+---
+
+## 🛠️ O que o Pipeline Faz
+
+O script `pipeline.py` processa os dados brutos, corrigindo falhas de sensores e do sistema de bordo através das seguintes etapas:
+
+1. **Ingestão & Diagnóstico Inicial:** Carrega o arquivo bruto, mapeia valores nulos por coluna, identifica linhas duplicadas e gera estatísticas descritivas básicas.
+2. **Limpeza de Dados:**
+   * Remove registros duplicados gerados por falhas do sistema de bordo.
+   * Preenche valores nulos de temperatura utilizando a mediana da coluna (sensor offline durante saltos).
+   * Filtra e remove inconsistências físicas (radiação negativa ou velocidade acima de 100% da luz).
+   * Padroniza colunas de texto (`agente` e `local`) removendo espaços extras e convertendo para minúsculas.
+   * Corrige variações de escrita na coluna `anomalia_temporal` (ex: "Sim", "SIM", "sim" viram "sim").
+3. **Transformação Avançada:**
+   * Cria a coluna `temperatura_celsius` (convertida de Kelvin).
+   * Cria a coluna `anomalia_bool` (conversão para tipo booleano True/False).
+   * Gera tabelas de agrupamento (`groupby`) para análise de radiação por local, energia por agente e contagem exata de anomalias.
+4. **Exportação:** Salva o dataset final limpo em `.csv` e gera um relatório unificado com os agrupamentos em formato `.html`.
+
+---
+
+## 📁 Estrutura do Projeto
+
+```text
+chronos_pipeline/
+├── dados/
+│   ├── chronos_raw.csv         ← Dataset original bruto (não modificar)
+│   └── chronos_limpo.csv       ← Output final tratado pelo pipeline
+├── relatorio/
+│   └── relatorio_completo.html ← Relatório HTML contendo as tabelas de agrupamento
+└── pipeline.py                 ← Script principal de automação do tratamento
